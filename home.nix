@@ -25,7 +25,7 @@
     oh-my-zsh = {
       enable = true;
       plugins = [ "git" # "you-should-use" "thefuck"
-    ];
+      ];
       theme = "gnzh";
     };  
 
