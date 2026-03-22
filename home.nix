@@ -21,6 +21,21 @@
 #    };
     autosuggestion.enable = true;
     syntaxHighlighting.enable = true;
+
+    oh-my-zsh = {
+      enable = true;
+      plugins = [ "git" # "you-should-use" "thefuck"
+    ];
+      theme = "gnzh";
+    };  
+
+#    zplug = {
+#      enable = true;
+#      plugins = [
+#        { name = "romkatv/powerlevel10k"; tags = [ as:theme depth:1 ]; }
+#        { name = "nvbn/thefuck"; }
+#      ];
+#    };
   };
 
 #  programs.starship = {
